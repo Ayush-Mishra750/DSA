@@ -14,7 +14,7 @@ public:
         for(int i=0;i<256;i++){
             if(ans[i]!=0)
             return 0;
-            else continue;
+          
         }
         return 1;
     }
